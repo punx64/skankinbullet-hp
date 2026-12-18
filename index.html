@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Skanki'N BulleT Official Site</title>
+  <meta name="description" content="東京発の7人編成スカパンクバンド Skanki'N BulleT 公式サイト。SING! DANCE! SKANKIN'!">
+  <!-- 試用版：公開前に noindex を外すこと -->
+  <meta name="robots" content="noindex">
+  <!-- OGP（SNSでシェアされたときの表示） -->
+  <meta property="og:title" content="Skanki'N BulleT Official Site">
+  <meta property="og:description" content="東京発の7人編成スカパンクバンド Skanki'N BulleT 公式サイト。SING! DANCE! SKANKIN'!">
+  <meta property="og:type" content="website">
+  <!-- 公開URLが決まったら og:image を絶対URL（https://〜/images/hp-artist-photo.jpg）に差し替えること -->
+  <meta property="og:image" content="images/hp-artist-photo.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header" id="top">
+    <a href="#top" class="logo"><img src="images/hp-logo.jpg" alt="" class="logo-icon" width="40" height="40"><img src="images/hp-bandname-script.png" alt="Skanki'N BulleT" class="logo-script" width="600" height="186"></a>
+    <button class="menu-btn" aria-label="メニューを開く" aria-expanded="false" aria-controls="nav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="nav">
+      <a href="#live">LIVE</a>
+      <a href="#about">ABOUT</a>
+      <a href="#biography">BIOGRAPHY</a>
+      <a href="#history">HISTORY</a>
+      <a href="#video">VIDEO</a>
+      <a href="#contact">SNS / CONTACT</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+      <!-- 背景：アー写をぼかして暗くしたもの＋オーバーレイ（css/style.css の .hero-bg / .hero-overlay） -->
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="hero-checker" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <!-- アー写：切らずに全体を表示（メンバー全員が入る） -->
+        <figure class="hero-photo">
+          <img src="images/hp-artist-photo.jpg" alt="Skanki'N BulleT アーティスト写真" width="1179" height="786">
+        </figure>
+        <!-- ロゴと文字：写真とは別の場所（スマホは写真の下、PCは写真の左）に置き、メンバーに被らない -->
+        <div class="hero-text">
+          <img class="hero-logo" src="images/hp-logo.jpg" alt="Skanki'N BulleT ロゴ" width="512" height="512">
+          <p class="hero-genre">SKA PUNK BAND FROM TOKYO</p>
+          <!-- バンド名は画面には出さない（検索・読み上げ用に見出しだけ残す） -->
+          <h1 class="visually-hidden">Skanki'N BulleT</h1>
+          <p class="hero-copy">SING! DANCE! SKANKIN'!</p>
+          <a href="#live" class="btn btn-primary">NEXT LIVE ▶</a>
+        </div>
+      </div>
+      <div class="hero-marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>SING! DANCE! SKANKIN'! ★ </span><span>SING! DANCE! SKANKIN'! ★ </span><span>SING! DANCE! SKANKIN'! ★ </span><span>SING! DANCE! SKANKIN'! ★ </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== LIVE ===== -->
+    <section class="section" id="live">
+      <h2 class="section-title"><span class="en">LIVE</span><span class="ja">次回ライブ情報</span></h2>
+
+      <article class="live-card reveal">
+        <div class="live-date">
+          <span class="date-num">2026.12.30</span>
+          <span class="date-day">（水）</span>
+        </div>
+        <div class="live-body">
+          <h3 class="live-title">HIGHWAY STAR VOL.20 年末SPECIAL</h3>
+          <dl class="live-info">
+            <dt>会場 / VENUE</dt><dd>新宿ANTIKNOCK</dd>
+            <dt>出演時間 / STAGE</dt><dd>19:00–19:25</dd>
+            <dt>料金 / TICKET</dt><dd>前売 ¥2,500＋1ドリンク<br>当日 ¥3,000＋1ドリンク</dd>
+          </dl>
+          <a href="#contact" class="btn btn-primary">チケット予約について</a>
+        </div>
+      </article>
+
+      <p class="note">※ 情報は変更になる場合があります。最新情報はSNSをご確認ください。</p>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="section section-alt" id="about">
+      <h2 class="section-title"><span class="en">ABOUT</span><span class="ja">バンド紹介</span></h2>
+
+      <div class="about-grid">
+        <img class="about-photo reveal" src="images/hp-live-photo.jpg" alt="Skanki'N BulleTのライブ写真" width="1400" height="933" loading="lazy">
+        <div class="about-text reveal">
+          <p class="about-lead">SING! DANCE! SKANKIN'!</p>
+          <p>Skanki'N BulleTは、東京発の7人編成スカパンクバンド。サウンドは、スカパンクにメロコア・レゲエ・ボサノバ・EDMの要素を取り入れている。跳ねるウラ打ちのリズムに3管ホーンが重なり、初めて聴く曲でも自然と体が揺れだす。</p>
+          <p>ライブの楽しみ方はシンプル。飲んで歌って踊って、体を動かし日頃の運動不足を解消。振り付けも予習もいらない。隣の知らない誰かと一緒に跳ねて、汗をかいて最高の思い出を持って帰ろう。</p>
+          <p>観るライブじゃない。参加するライブ。<br>はじめての人こそ、フロアの真ん中へ。</p>
+        </div>
+      </div>
+
+      <h3 class="sub-title"><span class="en">MEMBER</span><span class="ja">メンバー</span></h3>
+      <ul class="member-list">
+        <li class="member reveal"><span class="member-name">ちゃろ</span><span class="member-part">Vo</span></li>
+        <li class="member reveal"><span class="member-name">Kazu</span><span class="member-part">G &amp; Cho</span></li>
+        <li class="member reveal"><span class="member-name">萌見</span><span class="member-part">Tb &amp; Cho</span></li>
+        <li class="member reveal"><span class="member-name">Yuta</span><span class="member-part">B &amp; Cho</span></li>
+        <li class="member reveal"><span class="member-name">YUJI</span><span class="member-part">Dr</span></li>
+        <li class="member reveal"><span class="member-name">SHOW-YA<small class="member-support">（サポート）</small></span><span class="member-part">Tp</span></li>
+        <li class="member reveal"><span class="member-name">ピタ子<small class="member-support">（サポート）</small></span><span class="member-part">A.sax</span></li>
+      </ul>
+    </section>
+
+    <!-- ===== BIOGRAPHY ===== -->
+    <section class="section" id="biography">
+      <h2 class="section-title"><span class="en">BIOGRAPHY</span><span class="ja">バイオグラフィー</span></h2>
+      <ol class="history-list">
+        <li class="history-item reveal"><span class="history-date">2021.7.1</span><p class="history-text">1stシングル「ランドセル」配信</p><a class="history-link" href="https://www.youtube.com/watch?v=KM3NebMFrKQ" target="_blank" rel="noopener">「ランドセル」MVを見る ▶</a></li>
+        <li class="history-item reveal"><span class="history-date">2023.9.9</span><p class="history-text">2ndシングル「みちしるべ」配信</p><a class="history-link" href="https://www.tunecore.co.jp/artists/Charoction" target="_blank" rel="noopener">配信ページで聴く ▶</a></li>
+        <li class="history-item reveal"><span class="history-date">2024.9.13</span><p class="history-text">YAE Label Japan第一弾スプリットアルバムに参加。3ピースメロディックパンクバンドのADDICTIONと各4曲ずつ収録</p><a class="history-link" href="https://www.youtube.com/watch?v=P9NetKJNHFE" target="_blank" rel="noopener">収録曲「メモリー」MVを見る ▶</a></li>
+      </ol>
+    </section>
+
+    <!-- ===== HISTORY ===== -->
+    <section class="section section-alt" id="history">
+      <h2 class="section-title"><span class="en">HISTORY</span><span class="ja">ヒストリー</span></h2>
+      <ol class="history-list">
+        <li class="history-item reveal"><span class="history-date">2019.11月</span><p class="history-text">ちゃろwith ADDICTIONでバンドスタート</p></li>
+        <li class="history-item reveal"><span class="history-date">2019.12.3</span><p class="history-text">バンドとして初ライブ@Wild Side Tokyo(新宿)</p></li>
+        <li class="history-item reveal"><span class="history-date">2020.8.14</span><p class="history-text">吉祥寺Black&amp;Blueを中心に「ちゃろクション」として正式に活動開始</p></li>
+        <li class="history-item reveal"><span class="history-date">2021.6.18</span><p class="history-text">錦糸町Rebirth 吉祥寺から別のライブハウスへ活動範囲を広げる</p></li>
+        <li class="history-item reveal"><span class="history-date">2021.9.12</span><p class="history-text">自主企画スタート＠吉祥寺Black&amp;Blue</p></li>
+        <li class="history-item reveal"><span class="history-date">2022.9.11</span><p class="history-text">2回目の自主企画@吉祥寺Black&amp;Blue</p></li>
+        <li class="history-item reveal"><span class="history-date">2023.9.10</span><p class="history-text">3回目の自主企画 Wレコ発 ADDICTIONとの2ndシングル同時配信@錦糸町Rebirth</p></li>
+        <li class="history-item reveal"><span class="history-date">2023.10.29</span><p class="history-text">岡谷BarAsia(長野県) 初の県外ライブ</p></li>
+        <li class="history-item reveal"><span class="history-date">2024.9.13</span><p class="history-text">4回目の自主企画 スプリットアルバム「KILLER TUNE」発売 この時にホーンセクション(トランペット・トロンボーン)を迎える</p></li>
+        <li class="history-item reveal"><span class="history-date">2024.11.23</span><p class="history-text">KILLER TUNEリリースツアー@松本ALECX(長野県)</p></li>
+        <li class="history-item reveal"><span class="history-date">2024.12.14</span><p class="history-text">KILLER TUNEリリースツアー@心斎橋Balls8(大阪府)</p></li>
+        <li class="history-item reveal"><span class="history-date">2025.7.26</span><p class="history-text">KILLER TUNEリリースツアー@越谷EASY GOINGS(埼玉県)</p></li>
+        <li class="history-item reveal"><span class="history-date">2025.8.30</span><p class="history-text">KILLER TUNEリリースツアー@新宿ANTIKNOCK</p></li>
+        <li class="history-item reveal"><span class="history-date">2025.9.13</span><p class="history-text">KILLER TUNEリリースツアーファイナル@錦糸町Rebirth ホーンセクション3人迎える</p></li>
+        <li class="history-item reveal"><span class="history-date">2026.4.1</span><p class="history-text">バンド名をSkanki'N BulleTと改名及び現在のホーンセクション3人を迎えて正式なスカバンドへ</p></li>
+        <li class="history-item reveal"><span class="history-date">2026.6.28</span><p class="history-text">改名後の1発目のライブ＠新宿ANTIKNOCK</p></li>
+      </ol>
+    </section>
+
+    <!-- ===== VIDEO ===== -->
+    <section class="section" id="video">
+      <h2 class="section-title"><span class="en">VIDEO</span><span class="ja">動画</span></h2>
+
+      <!-- 動画を変えるときは embed/ の後ろ（動画ID）を差し替える -->
+      <div class="video-wrap reveal">
+        <iframe src="https://www.youtube-nocookie.com/embed/bNAw3uorbi8"
+                title="Skanki'N BulleT YouTube" loading="lazy"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen></iframe>
+      </div>
+
+      <div class="mv-grid">
+        <figure class="mv-item reveal">
+          <div class="video-wrap">
+            <iframe src="https://www.youtube-nocookie.com/embed/KM3NebMFrKQ"
+                    title="「ランドセル」MV" loading="lazy"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen></iframe>
+          </div>
+          <figcaption class="mv-caption">「ランドセル」MV<small>1stシングル</small></figcaption>
+        </figure>
+        <figure class="mv-item reveal">
+          <div class="video-wrap">
+            <iframe src="https://www.youtube-nocookie.com/embed/P9NetKJNHFE"
+                    title="「メモリー」MV" loading="lazy"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen></iframe>
+          </div>
+          <figcaption class="mv-caption">「メモリー」MV<small>スプリットアルバム「KILLER TUNE」収録</small></figcaption>
+        </figure>
+      </div>
+      <p class="video-more"><a href="https://www.youtube.com/channel/UChKrAvCh05YoAmudoN7JfKg" target="_blank" rel="noopener">YouTubeチャンネルで他の動画を見る ▶</a></p>
+    </section>
+
+    <!-- ===== SNS / CONTACT ===== -->
+    <section class="section section-alt" id="contact">
+      <h2 class="section-title"><span class="en">SNS / CONTACT</span><span class="ja">リンク・お問い合わせ</span></h2>
+
+      <ul class="sns-list">
+        <li><a href="https://www.instagram.com/skankinbullet/" class="sns-btn reveal" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://www.youtube.com/channel/UChKrAvCh05YoAmudoN7JfKg" class="sns-btn reveal" target="_blank" rel="noopener">YouTube</a></li>
+        <li><a href="https://x.com/skankin2026" class="sns-btn reveal" target="_blank" rel="noopener">X</a></li>
+      </ul>
+
+      <div class="ticket-box reveal">
+        <h3 class="sub-title"><span class="en">TICKET</span><span class="ja">チケット予約のご案内</span></h3>
+        <p>Instagram <strong>@skankinbullet</strong> または X <strong>@skankin2026</strong> のDMで<br>「<strong>名前＋枚数</strong>」を送ってください。</p>
+        <div class="btn-row">
+          <a href="https://www.instagram.com/skankinbullet/" class="btn btn-primary" target="_blank" rel="noopener">InstagramでDMする</a>
+          <a href="https://x.com/skankin2026" class="btn btn-primary" target="_blank" rel="noopener">XでDMする</a>
+        </div>
+      </div>
+
+      <div class="contact-box reveal">
+        <h3 class="sub-title"><span class="en">CONTACT</span><span class="ja">お問い合わせ</span></h3>
+        <p>お問い合わせは <strong>YAE Label Japan</strong> までお願いします。</p>
+        <ul class="contact-list">
+          <li class="contact-mail">MAIL：<a href="mailto:yae.label.japan@gmail.com"><strong>yae.label.japan@gmail.com</strong></a></li>
+          <li>X：<a href="https://x.com/yae_label" target="_blank" rel="noopener"><strong>@yae_label</strong></a></li>
+          <li>Facebook：<a href="https://www.facebook.com/label.yae" target="_blank" rel="noopener"><strong>label.yae</strong></a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="footer-copy">SING! DANCE! SKANKIN'!</p>
+    <p>&copy; <span id="year"></span> YAE Label Japan</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
