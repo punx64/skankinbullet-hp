@@ -264,6 +264,41 @@ img { max-width: 100%; display: block; }
 .history-link { display: inline-block; margin-top: 8px; padding: 6px 12px; border: 2px solid var(--red); color: var(--white); text-decoration: none; font-size: .9rem; transition: background .15s; }
 .history-link:hover, .history-link:focus { background: var(--red); }
 
+/* ---------- GALLERY ---------- */
+/* スマホ2列／PC（768px以上）3列 */
+.gallery-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+.gallery-item a {
+  display: block; overflow: hidden; background: #000;
+  border: 2px solid var(--white); box-shadow: 5px 5px 0 var(--red);
+  transition: border-color .15s;
+}
+.gallery-item img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; transition: transform .3s; }
+.gallery-item a:hover, .gallery-item a:focus-visible { border-color: var(--red); outline: none; }
+.gallery-item a:hover img, .gallery-item a:focus-visible img { transform: scale(1.05); }
+.gallery-credit { margin: 28px 0 0; font-size: .85rem; color: var(--gray); text-align: right; }
+.gallery-credit a { color: var(--red); }
+@media (min-width: 768px) {
+  .gallery-grid { grid-template-columns: repeat(3, 1fr); gap: 28px; }
+  .gallery-item a { border-width: 3px; box-shadow: 8px 8px 0 var(--red); }
+}
+
+/* 拡大表示 */
+.lightbox {
+  width: 100%; height: 100%; max-width: none; max-height: none;
+  margin: 0; padding: 64px 16px; border: 0;
+  background: rgba(11, 11, 11, .95); color: var(--white);
+}
+.lightbox[open] { display: flex; align-items: center; justify-content: center; }
+.lightbox::backdrop { background: transparent; }
+.lightbox-img { max-width: 100%; max-height: 100%; border: 3px solid var(--white); }
+.lightbox-close {
+  position: absolute; top: 10px; right: 12px; width: 44px; height: 44px; padding: 0;
+  background: var(--red); color: var(--white); border: 0; cursor: pointer;
+  font-size: 1.8rem; line-height: 1;
+}
+.lightbox-close:hover, .lightbox-close:focus-visible { background: var(--white); color: var(--red); outline: none; }
+html:has(.lightbox[open]) { overflow: hidden; }
+
 /* ---------- VIDEO ---------- */
 .video-wrap {
   position: relative; aspect-ratio: 16 / 9; margin-bottom: 24px;
@@ -367,6 +402,11 @@ img { max-width: 100%; display: block; }
   .sns-list { grid-template-columns: repeat(3, 1fr); }
   .hero { padding-left: 32px; padding-right: 32px; }
   #video > .video-wrap { max-width: 860px; margin-left: auto; margin-right: auto; margin-bottom: 40px; }
+}
+
+/* タブレット縦：メニュー7項目がロゴに重ならないよう少し詰める */
+@media (min-width: 768px) and (max-width: 859px) {
+  .nav a { font-size: .9rem; padding: 8px 6px; }
 }
 
 /* PC（横長画面）：左にロゴと文字、右に写真 */

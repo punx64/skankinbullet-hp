@@ -33,6 +33,26 @@
     targets.forEach(function (t) { t.classList.add('is-visible'); });
   }
 
+  // GALLERY：写真をタップすると拡大表示（×・写真の外側・Escで閉じる）
+  // 非対応のブラウザでは、リンクとして写真がそのまま開く
+  var grid = document.querySelector('.gallery-grid');
+  var box = document.getElementById('lightbox');
+  if (grid && box && typeof box.showModal === 'function') {
+    var boxImg = box.querySelector('.lightbox-img');
+    grid.addEventListener('click', function (e) {
+      var link = e.target.closest('a');
+      if (!link || e.ctrlKey || e.metaKey || e.shiftKey) { return; }
+      e.preventDefault();
+      boxImg.src = link.href;
+      boxImg.alt = link.querySelector('img').alt;
+      box.showModal();
+    });
+    box.addEventListener('click', function (e) {
+      if (e.target !== boxImg) { box.close(); }
+    });
+    box.addEventListener('close', function () { boxImg.removeAttribute('src'); });
+  }
+
   // フッターの年
   document.getElementById('year').textContent = new Date().getFullYear();
 })();
