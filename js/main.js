@@ -35,12 +35,12 @@
 
   // GALLERY：写真をタップすると拡大表示（×・写真の外側・Escで閉じる）
   // 非対応のブラウザでは、リンクとして写真がそのまま開く
-  var grid = document.querySelector('.gallery-grid');
+  var gallery = document.getElementById('gallery');
   var box = document.getElementById('lightbox');
-  if (grid && box && typeof box.showModal === 'function') {
+  if (gallery && box && typeof box.showModal === 'function') {
     var boxImg = box.querySelector('.lightbox-img');
-    grid.addEventListener('click', function (e) {
-      var link = e.target.closest('a');
+    gallery.addEventListener('click', function (e) {
+      var link = e.target.closest('.gallery-item a');
       if (!link || e.ctrlKey || e.metaKey || e.shiftKey) { return; }
       e.preventDefault();
       boxImg.src = link.href;

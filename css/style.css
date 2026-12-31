@@ -277,6 +277,9 @@ img { max-width: 100%; display: block; }
 /* ---------- GALLERY ---------- */
 /* スマホ2列／PC（768px以上）3列 */
 .gallery-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+.gallery-title { margin: 0 0 18px; padding-left: 12px; border-left: 6px solid var(--red); font-size: 1.1rem; line-height: 1.4; }
+.gallery-grid + .gallery-title { margin-top: 56px; }
+.gallery-date { font-family: var(--font-display); font-weight: 400; font-size: 1.5rem; letter-spacing: .04em; color: var(--red); margin-right: 4px; }
 .gallery-item a {
   display: block; overflow: hidden; background: #000;
   border: 2px solid var(--white); box-shadow: 5px 5px 0 var(--red);
