@@ -264,6 +264,16 @@ img { max-width: 100%; display: block; }
 .history-link { display: inline-block; margin-top: 8px; padding: 6px 12px; border: 2px solid var(--red); color: var(--white); text-decoration: none; font-size: .9rem; transition: background .15s; }
 .history-link:hover, .history-link:focus { background: var(--red); }
 
+/* BIOGRAPHYのリリース項目：左にジャケット、右に日付・タイトル・リンク */
+.release { display: grid; grid-template-columns: 88px minmax(0, 1fr); gap: 14px; align-items: start; }
+.release-jacket { width: 100%; height: auto; border: 2px solid var(--white); box-shadow: 4px 4px 0 var(--red); }
+.release .history-date { line-height: 1.2; }
+.release .history-link { font-size: .8rem; padding: 6px 8px; }
+@media (min-width: 768px) {
+  .release { grid-template-columns: 140px minmax(0, 1fr); gap: 24px; }
+  .release .history-link { font-size: .9rem; padding: 6px 12px; }
+}
+
 /* ---------- GALLERY ---------- */
 /* スマホ2列／PC（768px以上）3列 */
 .gallery-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
